@@ -1,6 +1,6 @@
 # Projects Portfolio
 
-A personal project showcase for Sainath Radharapu — a "playground"-style grid of shipped work, each project with its own detail page.
+A personal project showcase for Sainath Radharapu built with **React** and **Vite** — a "playground"-style grid of shipped work, each project with its own detail page, plus an embedded Instagram Reels portfolio.
 
 ## Projects
 
@@ -12,31 +12,50 @@ A personal project showcase for Sainath Radharapu — a "playground"-style grid 
 
 ## Structure
 
-Plain HTML/CSS/JS — no framework, no build step.
+Built with React 19, React Router 7, and Vite 6.
 
 ```
-index.html                        home page: scattered project grid, auto-rotating screenshot carousels
-projects/<slug>/index.html        one detail page per project
-video-editor/index.html           All Reels page (18 embedded reels, grouped by 9:16 and 16:9)
-video-editor/best-picks/index.html Best Picks page (6 featured reels, grouped by 9:16 and 16:9)
-css/style.css                     shared styling
-js/carousel.js                    auto-rotating screenshot carousel
-js/avatar-tilt.js                 cursor-reactive 3D avatar tilt
-js/reels.js                       Instagram Reels embed grid and 9:16 / 16:9 grouping
-assets/                           project screenshots and avatar image
+index.html                  Vite HTML entry
+vercel.json                 SPA rewrite rules for client-side routes on Vercel
+public/assets/              project screenshots and avatar image
+src/
+  main.jsx                  React entry point and global stylesheet import
+  App.jsx                   client-side router and scroll management
+  styles/style.css          shared styling
+  data/
+    profile.js              author info and social/contact links
+    projects.js             project cards and detail-page content
+    reels.js                Instagram Reels dataset
+  components/
+    Navbar.jsx              shared top navigation
+    Footer.jsx              shared footer
+    SocialRow.jsx           LinkedIn & Instagram icon links
+    Carousel.jsx            auto-rotating screenshot carousel
+    TiltAvatar.jsx          cursor-reactive 3D avatar tilt
+    ReelsGrid.jsx           Instagram Reels embeds & 9:16 / 16:9 grouping
+  pages/
+    HomePage.jsx            home page with hero and project playground grid
+    ProjectDetailPage.jsx   per-project detail view (/projects/:slug)
+    VideoEditorPage.jsx     All Reels (/video-editor/) & Best Picks (/video-editor/best-picks/)
 ```
 
 ## Running locally
 
-```
-python3 -m http.server 8000
+```bash
+npm install
+npm run dev
 ```
 
-then open `http://localhost:8000`.
+## Building for production
+
+```bash
+npm run build
+npm run preview
+```
 
 ## Deploying
 
-Static site, no build step — works as-is on GitHub Pages, Vercel, or Netlify.
+Configured for Vercel via `vercel.json` SPA rewrites (`vite build` outputs to `dist/`).
 
 ## Author
 
