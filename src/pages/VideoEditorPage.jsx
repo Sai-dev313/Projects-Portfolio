@@ -15,8 +15,8 @@ export default function VideoEditorPage({ mode = "all" }) {
 
   useEffect(() => {
     document.title = isBest
-      ? `Best Picks — Video Editor — ${PROFILE.name}`
-      : `All Reels — Video Editor — ${PROFILE.name}`;
+      ? `Best Picks — Content Curator — ${PROFILE.name}`
+      : `All Reels — Content Curator — ${PROFILE.name}`;
   }, [isBest]);
 
   return (
@@ -60,7 +60,7 @@ export default function VideoEditorPage({ mode = "all" }) {
                 <b>{PROFILE.name}</b>
               </div>
               <div className="role">
-                Video Editor ·{" "}
+                Content Curator ·{" "}
                 <a
                   href={PROFILE.instagram}
                   target="_blank"
