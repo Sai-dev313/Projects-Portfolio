@@ -7,6 +7,7 @@ A personal project showcase for Sainath Radharapu — a "playground"-style grid 
 - **Maha Furnitures** — production site for a custom furniture brand (catalog, booking, showroom finder)
 - **SolarCredit** — blockchain-backed marketplace turning surplus rooftop solar generation into tradable credits
 - **Ammamma Inti Vantalu** — custom Shopify storefront for a homemade Telugu food brand
+- **Builder Map** — interactive 3D globe and drill-down map for the Embarko Student Challenge (`#DeployWithEmbarko`)
 - **Video Editor** — embedded Instagram Reels portfolio featuring 6 Best Picks and 18 total edited reels
 
 ## Structure
