@@ -51,7 +51,7 @@ export default function VideoEditorPage({ mode = "all" }) {
           <h1>
             {isBest
               ? "Best Picks — my top 6 Instagram Reel edits"
-              : "Video Editor — all edited Instagram Reels"}
+              : "Content Curator — Tech & AI (Varun Mayya, Ansh Mehra inspo & similar channels)"}
           </h1>
           <div className="who">
             <TiltAvatar />
